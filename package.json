@@ -1,0 +1,21 @@
+{
+  "author": "",
+  "bugs": {
+    "url": "https://github.com/ELIZAN626/Analisis_Estatico/issues"
+  },
+  "description": "",
+  "homepage": "https://github.com/ELIZAN626/Analisis_Estatico#readme",
+  "keywords": [],
+  "license": "ISC",
+  "main": "hello.js",
+  "name": "analisis_estatico",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ELIZAN626/Analisis_Estatico.git"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "type": "commonjs",
+  "version": "1.0.0"
+}

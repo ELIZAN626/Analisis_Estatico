@@ -19,6 +19,7 @@ repos:
       - id: name-tests-test
         args: [--pytest-test-first]
       - id: pretty-format-json
+        args: [--autofix]
       - id: requirements-txt-fixer
       - id: sort-simple-yaml
       - id: trailing-whitespace
@@ -49,3 +50,19 @@ repos:
     hooks:
       - id: check-github-actions
       - id: check-github-workflows
+
+  - repo: https://github.com/pre-commit/mirrors-eslint
+    rev: v8.56.0
+    hooks:
+      - id: eslint
+        additional_dependencies:
+          - eslint@8.56.0
+        files: \.js$
+        args:
+          - "--env=browser"
+          - "--env=node"
+          - "--env=es2021"
+          - "--rule=indent: ['error', 2]"
+          - "--rule=quotes: ['error', 'double']"
+          - "--rule=no-console: off"
+          - "--no-eslintrc"
